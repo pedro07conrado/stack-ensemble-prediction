@@ -2,7 +2,7 @@
 
 Projeto de TCC sobre a **previsão de vitória do mandante** no Novo Basquete Brasil. O estudo usa estatísticas pré-jogo de 14 temporadas para comparar cinco classificadores, duas estratégias de votação e variantes de *stacking*.
 
-[Leia o TCC de Pedro Conrado Negreiro da Silva (PDF)](https://github.com/user-attachments/files/36516897/TCC___Pedro_Conrado_Negreiro_da_Silva._revisao_2.pdf)
+[Leia o TCC (PDF)](https://github.com/user-attachments/files/36516897/TCC___Pedro_Conrado_Negreiro_da_Silva._revisao_2.pdf)
 
 ## Como funciona
 
