@@ -18,3 +18,13 @@ Projeto de TCC sobre a **previsão de vitória do mandante** no Novo Basquete Br
 | Como o próximo jogo é testado e onde consultar as métricas | [Teste, avaliação e resultados](docs/avaliacao/README.md) |
 
 Os CSVs versionados permitem consultar as [previsões dos modelos base](results/experimento_03_detalhado/) e os [resultados do stack](results/experimento_04_stack/) diretamente no GitHub.
+
+## Arquiteturas
+
+### Stack ensemble
+
+![Arquitetura do stack ensemble](docs/imagens/stack_ensemble.png)
+
+### Stack ensemble enriquecido
+
+![Arquitetura do stack ensemble enriquecido](docs/imagens/stack_ensemble_enriquecido.png)

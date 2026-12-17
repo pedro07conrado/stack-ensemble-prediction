@@ -37,14 +37,6 @@ python -m notebook
 | Stack com XGBoost | 5 probabilidades | [`stack_ensemble_xgboost.ipynb`](../../notebooks/stack_ensemble_xgboost.ipynb) |
 | Stack enriquecido com Regressão Logística | 5 probabilidades + 58 atributos pré-jogo recuperados dos CSVs de teste | [`stack_ensemble_reabastecido.ipynb`](../../notebooks/stack_ensemble_reabastecido.ipynb) |
 
-### Arquiteturas
-
-**Stack ensemble**
-
-![Cinco modelos base geram probabilidades para treinar o meta-modelo](https://github.com/user-attachments/assets/b651a94d-d127-4f67-8232-02ca8a1078a3)
-
-**Stack ensemble enriquecido**
-
-![O meta-modelo recebe as probabilidades dos modelos base e os atributos pré-jogo](https://github.com/user-attachments/assets/3ef65ed9-0221-4bce-b167-cba2b6461e10)
+Veja os [diagramas das duas arquiteturas](../../README.md#arquiteturas).
 
 Veja como as variantes são comparadas no [guia de teste e avaliação](../avaliacao/README.md).
